@@ -1,0 +1,1 @@
+Al grupo de trabajo se le pidió realizar una extensión en C++ para el IDE Visual Studio Code que permita facilitar el manejo de memoria con funcionalidades como Heap Visualizer, Garbage Collector y Remote Memory.
