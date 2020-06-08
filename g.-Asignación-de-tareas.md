@@ -1,0 +1,47 @@
+### Dennis Jiménez
+- Ejecutar garbage collector
+- Comprobar método new
+- Asignar ID
+- Guardar direcciones
+- Comprobar llamada del destructor
+- Eliminar referencia
+- Comprobar conteo de referencias
+- Liberar VsPointer
+- Pedir IP, contraseña y puerto del server
+- Comprobar si el server existe
+- Pasar al siguiente paso
+- Pedir nombre de usuario
+- Generar boton
+- Detectar boton
+- Comprobar conexion con el servidor
+- Generar archivo json
+- Pedir comando
+- Generar copia
+- Importar
+- Habilitar extensiones
+- Pedir IP, contraseña y puerto del server
+- Encriptar contraseña
+- Generar Json de datos
+- Asignar ID a Json datos
+- Guardar datos
+- Comprobar peticion
+- Comparar ID
+- Enviar Json
+
+### Roy Chavarría
+- Abrir ventana
+- Mostrar acciones
+- Desplegar opciones
+- Habilitar texto
+- Recibir comando
+- Comparar con los disponibles
+- Acceder
+- Esperar comando
+- Acceder a VsPointer
+- Llamar metodo
+- Ejecutar visualizer
+- Conectar con garbage collector
+- Mostrar representacion del garbage collector
+- Tomar VsPointer
+- Mostrar tipo, valor, ubicación en memoria y numero de referencia
+- Pasar al siguiente
