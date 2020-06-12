@@ -12,7 +12,7 @@
 10. Como usuario quiero probar la conexión.
 11. Como usuario quiero crear una copia de la biblioteca.
 12. Como usuario quiero guardar los datos en un servidor.
-13. Como usuario quiero extrae los datos del servidor
+13. Como usuario quiero extraer los datos del servidor
 
 **Features**
 
