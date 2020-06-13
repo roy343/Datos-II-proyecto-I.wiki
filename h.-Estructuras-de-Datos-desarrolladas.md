@@ -1,2 +1,2 @@
-### Listas
-Las listas son conjuntos de datos relacionados entre ellos. Pueden usarse para tomar registro de datos y accesadas mediante algoritmos de búsqueda
+### Arrays
+Las listas son conjuntos de datos relacionados entre ellos. El garbage collector usa arrays para manejar los datos
