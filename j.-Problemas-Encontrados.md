@@ -1,1 +1,1 @@
-a
+Errores graves con el garbage collector, fue necesario eliminarlo y empezar de cero
